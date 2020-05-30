@@ -1,2 +1,2 @@
-data-qa
-automation
+- data-qa
+- automation
